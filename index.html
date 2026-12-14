@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Race Condition Simulation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Race Condition & Mutex Simulation</h1>
+
+  <div>
+    <label for="mode-select">Mode:</label>
+    <select id="mode-select">
+      <option value="without-mutex">Without Mutex</option>
+      <option value="with-mutex">With Mutex</option>
+    </select>
+    <button id="next-button">Next Step</button>
+    <button id="reset-button">Reset</button>
+  </div>
+
+  <div>
+    <p>Shared Counter: <span id="counter-value">0</span></p>
+    <p>Lock Status: <span id="lock-status">Unlocked</span></p>
+  </div>
+
+  <div>
+    <h3>Process P1</h3>
+    <p>Status: <span id="p1-status">Ready</span></p>
+    <p>Local Value: <span id="p1-local">0</span></p>
+  </div>
+
+  <div>
+    <h3>Process P2</h3>
+    <p>Status: <span id="p2-status">Ready</span></p>
+    <p>Local Value: <span id="p2-local">0</span></p>
+  </div>
+
+  <div>
+    <h3>Step Description:</h3>
+    <p id="step-description">Waiting to start simulation.</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
